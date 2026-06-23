@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2d6a4f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    border: 5px solid #1b4332;
+}
+
+.header h1 {
+    text-align: center;
+    color: #1b4332;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #d8f3dc;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 2px solid #40916c;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: #1b4332;
+    font-size: 0.9rem;
+}
+
+#grid-size {
+    width: 55px;
+    padding: 5px;
+    border: 2px solid #40916c;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+    color: #1b4332;
+    background-color: white;
+    outline: none;
+}
+
+#grid-size:focus {
+    border-color: #2d6a4f;
+    background-color: #f0fff1;
+}
+
+button {
+    padding: 7px 14px;
+    border: 2px solid #1b4332;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#resize-btn {
+    background-color: #40916c;
+}
+
+#resize-btn:hover {
+    background-color: #2d6a4f;
+}
+
+.btn {
+    background-color: #e63946;
+    border-color: #c1121f;
+}
+
+.btn:hover {
+    background-color: #c1121f;
+}
+
+.sketch-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d8f3dc;
+    border-radius: 15px;
+    padding: 15px;
+    border: 3px solid #40916c;
+}
+
+.grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 450px;
+    height: 450px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid #1b4332;
+}
+
+.grid-item {
+    border: 1px solid #b7e4c7;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+@media (max-width: 550px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .header h1 {
+        font-size: 1.2rem;
+    }
+    
+    .grid-container {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .controls {
+        gap: 8px;
+    }
+    
+    button {
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+}
